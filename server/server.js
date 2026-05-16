@@ -29,7 +29,7 @@ require('dotenv').config();
 
 // Auth Routes-ஐ இம்போர்ட் செய்கிறோம்
 const authRoutes = require('./routes/authRoutes');
-
+require('./db/db');
 const app = express();
 
 // 1. Middleware செட்டப்
