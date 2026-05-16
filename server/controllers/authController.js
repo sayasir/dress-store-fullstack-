@@ -1,32 +1,33 @@
-// 1. Send OTP - வெறும் கன்சோல் செக் மட்டும்
+// 1. Send OTP - வெறும் கன்சோல் செக் மற்றும் ரெஸ்பான்ஸ்
 exports.sendOtp = async (req, res) => {
     try {
-        // உங்கள் பேக்கெண்ட் டெர்மினலில் இது பிரிண்ட் ஆகும்
         console.log("====================================");
-        console.log("🚀 Yasir, sendOtp API is Working Perfectly!");
+        console.log("🚀 Yasir, sendOtp API Controller is Executed!");
         console.log("====================================");
 
-        res.status(200).json({
+        return res.status(200).json({
             success: true,
-            message: "Success! sendOtp API route is connected."
+            message: "Success! sendOtp API route + controller connected perfectly."
         });
     } catch (error) {
-        res.status(500).json({ success: false, message: "Server Error" });
+        console.error("Error in sendOtp:", error);
+        return res.status(500).json({ success: false, message: "Server Error" });
     }
 };
 
-// 2. Register - வெறும் கன்சோல் செக் மட்டும்
+// 2. Register User
 exports.registerUser = async (req, res) => {
     try {
         console.log("====================================");
-        console.log("🚀 Yasir, registerUser API is Working Perfectly!");
+        console.log("🚀 Yasir, registerUser API Controller is Executed!");
         console.log("====================================");
 
-        res.status(200).json({
+        return res.status(200).json({
             success: true,
-            message: "Success! registerUser API route is connected."
+            message: "Success! registerUser API route + controller connected perfectly."
         });
     } catch (error) {
-        res.status(500).json({ success: false, message: "Server Error" });
+        console.error("Error in registerUser:", error);
+        return res.status(500).json({ success: false, message: "Server Error" });
     }
 };
